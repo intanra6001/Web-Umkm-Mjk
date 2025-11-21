@@ -1,0 +1,152 @@
+[
+  {
+    "nama": "Naraja Hijab",
+    "kategori": "Fashion",
+    "alamat": "Kecamatan Dawar Blandong",
+    "alamat_lengkap": "Dsn.Pelem, RT.03/RW.05, Pelem, Cendoro, Kec. Dawar Blandong, Kabupaten Mojokerto, Jawa Timur 61354",
+    "gambar": "assets/img/umkm/naraja_hijab.png",
+    "deskripsi": "Narajah Hijab merupakan UMKM lokal yang berlokasi di Chendoro, Kecamatan Dawar Blandong yang menawarkan berbagai model hijab trendi dan nyaman untuk wanita.",
+    "lat": -7.338617412516317,
+    "lng": 112.37201499999999,
+    "kontak": "081232888546",
+    "instagram": "naraja_collection",
+    "galeri": [
+      "assets/img/umkm/naraja_hijab.png"
+    ]
+  },
+  {
+    "nama": "DnD Donat Kentang & Bakery",
+    "kategori": "Makanan dan Minuman",
+    "alamat": "Kecamatan Dlanggu",
+    "alamat_lengkap": "Jl. Raya Dlanggu No.34, Lebak, Dlanggu, Kec. Dlanggu, Kabupaten Mojokerto, Jawa Timur 61371",
+    "gambar": "assets/img/umkm/dnd.jpg",
+    "deskripsi": "DnD Donat Kentang & Bakery adalah UMKM lokal dari Kecamatan Dlanggu yang menghadirkan aneka donat kentang lembut, roti rumahan, dan produk bakery lainnya. Dibuat dari bahan berkualitas dan diolah dengan resep khas, setiap produknya memiliki rasa yang empuk, fresh, dan cocok untuk segala acara. DnD Donat berkomitmen untuk memberikan cita rasa terbaik dengan harga yang tetap ramah di kantong.",
+    "lat": -7.5652895521839705,
+    "lng": 112.48373510578764,
+    "kontak": "082131444434",
+    "instagram": "dnd_donat",
+    "galeri": [
+      "assets/img/umkm/dnd.jpg"
+    ]
+  },
+  {
+    "nama": "Onde Onde Panas Khas Mojokerto by Derums",
+    "kategori": "Makanan dan Minuman",
+    "alamat": "Kecamatan Gedeg",
+    "alamat_lengkap": "RT.02/RW.01, Kemantren, Kec. Gedeg, Kabupaten Mojokerto, Jawa Timur 61351",
+    "gambar": "assets/img/umkm/ondeonde.png",
+    "deskripsi": "Onde-Onde Panas Khas Mojokerto by Derums, hadir dengan cita rasa autentik khas kota onde-onde. Dibuat langsung saat dipesan, menghasilkan tekstur kulit yang renyah, isi kacang hijau lembut, dan aroma wangi yang khas. Cocok untuk camilan hangat yang fresh, gurih, dan nikmat setiap saat.",
+    "lat": -7.446971578562135, 
+    "lng": 112.42316422916113,
+    "kontak": "085607275718",
+    "instagram": "ondeondemoxer",
+    "galeri": [
+      "assets/img/umkm/ondeonde.png"
+    ]
+  },
+  {
+    "nama": "Dapoer Amy",
+    "kategori": "Makanan dan Minuman",
+    "alamat": "Kecamatan Kemlagi",
+    "alamat_lengkap": "Jl. Raya Kemlagi No.59, Semapir Lor, Mojokumpul, Kec. Kemlagi, Kabupaten Mojokerto, Jawa Timur 61353",
+    "gambar": "assets/img/umkm/dapoer_amy.jpg",
+    "deskripsi": "Temukan ragam Cake, Cookie, dan menu catering yang memikat selera Anda. Kunjungi kami di Jl. Raya Kemlagi No.59, Semapir Lor, Mojokumpul, Kec. Kemlagi, Mojokerto, Jawa Timur 61353, dan saksikan kelezatan tak terkalahkan.",
+    "lat": -7.396950020337076, 
+    "lng": 112.3895548478716,
+    "kontak": "081230301110",
+    "instagram": "dapoeramy",
+    "galeri": [
+      "assets/img/umkm/dapoer_amy.jpg"
+    ]
+  },
+  {
+    "nama": "Paffuto Patisserie",
+    "kategori": "Makanan dan Minuman",
+    "alamat": "Kecamatan Mojosari",
+    "alamat_lengkap": "Jl. Hayam Wuruk Kauman Gg. 4 No.51a, Rw. II, Mojosari, Kec. Mojosari, Kabupaten Mojokerto, Jawa Timur 61382",
+    "gambar": "assets/img/umkm/paffuto_patisserie.jpg",
+    "deskripsi": "Paffuto Patisserie, kegemilangan UMKM lokal, menghadirkan kelezatan kue kering dan basah yang luar biasa.",
+    "lat": -7.51925894679778,
+    "lng": 112.56048228465862,
+    "kontak": "087820300777",
+    "instagram": "paffutopatisseriereal",
+    "galeri": [
+      "assets/img/umkm/paffuto_patisserie.jpg"
+    ]
+  },
+  {
+    "nama": "MJC INDONESIA",
+    "kategori": "Fashion",
+    "alamat": "Kecamatan Puri",
+    "alamat_lengkap": "Jl. Hayam Wuruk Kauman Gg. 4 No.51a, Rw. II, Mojosari, Kec. Mojosari, Kabupaten Mojokerto, Jawa Timur 61382",
+    "gambar": "assets/img/umkm/mjc.jpg",
+    "deskripsi": "MJC merupakan usaha UMKM Lokal Mojokerto yang bergerak di bidang produksi sepatu dan sandal.",
+    "lat": -7.51102576670554,
+    "lng": 112.45263749560102,
+    "kontak": "085645590956",
+    "instagram": "mjcindonesiaofficial",
+    "galeri": [
+      "assets/img/umkm/mjc.jpg"
+    ]
+  },
+  {
+    "nama": "Semut Geni Konveksi",
+    "kategori": "Konveksi & Garment",
+    "alamat": "Kecamatan Puri",
+    "alamat_lengkap": "Jl. Raya Puri, RT.01/RW.01, Tegalsari, Kec. Puri, Kabupaten Mojokerto, Jawa Timur 61363",
+    "gambar": "assets/img/umkm/semutgeni.jpg",
+    "deskripsi": "Sebuah usaha mikro padat karya dibidang garmen yang lebih khusus untuk promosi/seragam. Harga produknya tergolong kompetitif, karena fasilitas produksi sendiri, dan pengambilan bahan langsung dari pabrik atau distributor besar. Kualitas bisa boleh diadu, karena sudah memiliki standar kerja mulai dari proses pola sampai quality control. Desainnya original, salah satu keunggulan UMKM ini adalah adanya team desain sendiri dengan background sekolah mode/busana, sehingga semua desain di gallery adalah desain original yang tidak banyak ditiru.",
+    "lat": -7.5452642765548426,
+    "lng": 112.45865157670693,
+    "kontak": "085236791177",
+    "instagram": "mojokertosablonkaos",
+    "galeri": [
+      "assets/img/umkm/semutgeni.jpg"
+    ]
+  },
+  {
+    "nama": "Lonara Gallery",
+    "kategori": "Fashion",
+    "alamat": "Kecamatan Sooko",
+    "alamat_lengkap": "Jalan R.A Basuni, Gang Kedungpring 1 No.7, Sooko, Jampirogo, Kec. Sooko, Kabupaten Mojokerto, Jawa Timur 61361",
+    "gambar": "assets/img/umkm/lonara.jpg",
+    "deskripsi": "Lonara Gallery melayami pemesanan sepatu kulit asli domba dan penjualan sepatu, sandal dan barang lainnya dari kulit asli dan sintetis.",
+    "lat": -7.503022619407256, 
+    "lng": 112.42158006340104,
+    "kontak": "082336896273",
+    "instagram": "lonaragalleryku",
+    "galeri": [
+      "assets/img/umkm/lonara.jpg"
+    ]
+  },
+  {
+    "nama": "Jamur Crispy Arifah",
+    "kategori": "Makanan dan Minuman",
+    "alamat": "Kecamatan Trawas",
+    "alamat_lengkap": "RT.001/RW.001, Trawas, Kec. Trawas, Kabupaten Mojokerto, Jawa Timur 61375",
+    "gambar": "assets/img/umkm/arifah_jaya.png",
+    "deskripsi": "Arifah Jaya adalah umkm yang memproduksi jamur crispy, pare crispy dan tepung crispy serbaguna. Sudah memiliki NIB, PIRT dan legalitas halal MUI.",
+    "lat": -7.630776857381424, 
+    "lng": 112.60460918779839,
+    "kontak": "085785061008",
+    "instagram": "jamurcrispyarifah",
+    "galeri": [
+      "assets/img/umkm/arifah_jaya.png"
+    ]
+  },
+  {
+    "nama": "Kolocokro Oblong Majapahit",
+    "kategori": "Fashion",
+    "alamat": "Kecamatan Trowulan",
+    "alamat_lengkap": "Jl. Candi brahu Gang.1 RT.2 RW.1 no 29 dusun kedungwulan, Desa, Maha Vihara Majapahit, Bejijong, Kec. Trowulan, Kabupaten Mojokerto, Jawa Timur 61362",
+    "gambar": "assets/img/umkm/kolocokro_oblong_majapahit.jpg",
+    "deskripsi": "Oleh oleh khas dari mbumi majapahit desa wisata bejijong mojokerto berupa kaos dengan logo majapahit yang di buat dengan desain original yang menarik di padu dengan kaos katun combat 30s dan sablon plastisol. Untuk ukuran dari anak anak hingga dewasa. ",
+    "lat": -7.555194227280177,
+    "lng": 112.37071786237637,
+    "kontak": "085745956277",
+    "instagram": "kolocokro_oblongmajapahit",
+    "galeri": [
+      "assets/img/umkm/kolocokro_oblong_majapahit.jpg"
+    ]
+  }
+]
